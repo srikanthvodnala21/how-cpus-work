@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="An animated, interactive course on how processors work: transistors and logic gates, binary, memory, the fetch-decode-execute cycle, pipelining, caches and multicore." />
+    <meta name="theme-color" content="#0a0c16" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>How CPUs Work</title>
+    <script>
+      try {
+        var t = localStorage.getItem('how-cpus-work-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
